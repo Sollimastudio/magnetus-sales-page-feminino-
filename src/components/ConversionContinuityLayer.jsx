@@ -109,7 +109,7 @@ export default function ConversionContinuityLayer() {
               <h3>O que esta oferta não promete</h3>
               <p>Não promete trazer alguém de volta, controlar outra pessoa ou produzir transformação sem aplicação.</p>
               <h3>O que ela entrega</h3>
-              <p>Um protocolo digital, materiais complementares, acesso imediato e 7 dias de garantia por R$ 69,90.</p>
+              <p>Um protocolo digital, materiais complementares, acesso imediato e 7 dias de garantia. Confira a condição vigente na oferta.</p>
               <button type="button" onClick={goToOffer}>Ver exatamente o que recebo</button>
             </aside>
           </div>
